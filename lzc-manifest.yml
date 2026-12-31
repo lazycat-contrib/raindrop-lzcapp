@@ -26,8 +26,8 @@ application:
 services:
   raindrop:
     # czyt/raindrop:v0.1.0
-    # upstream: czyt/raindrop:v0.9.0
-    image: registry.lazycat.cloud/czyt/czyt/raindrop:f5635073100522ce
+    # upstream: czyt/raindrop:v0.9.2
+    image: registry.lazycat.cloud/czyt/czyt/raindrop:9782012a622d1c40
     user: root
     environment:
       - RAINDROP_DATA_DIR=/data
